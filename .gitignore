@@ -1,6 +1,6 @@
 # Terraform working directory
 .terraform/
-
+ 
 # Terraform state files
 *.tfstate
 *.tfstate.*
@@ -52,3 +52,5 @@ terraform.rc
 
 # Linux
 *~
+
+ansible/hosts.ini
