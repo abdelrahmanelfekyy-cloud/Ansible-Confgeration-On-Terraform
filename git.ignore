@@ -1,0 +1,54 @@
+# Terraform working directory
+.terraform/
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Sensitive variable files
+*.tfvars
+*.tfvars.json
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform lock file (احذفه لو مش عايز تثبت نسخ الـ providers)
+# .terraform.lock.hcl
+
+# Plan files
+*.tfplan
+*.plan
+
+# CLI configuration
+.terraformrc
+terraform.rc
+
+# Environment files
+.env
+.env.*
+
+# SSH private keys
+*.pem
+*.key
+
+# Ansible retry files
+*.retry
+
+# VS Code
+.vscode/
+
+# IntelliJ
+.idea/
+
+# macOS
+.DS_Store
+
+# Linux
+*~
